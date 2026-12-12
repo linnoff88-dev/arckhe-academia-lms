@@ -1,6 +1,6 @@
-# Arckhé AI Academy — LMS
+# ARCKHÉ AI Academy — LMS
 
-Plataforma de cursos de IA aplicada da Arckhé AI: 17 módulos × 3 trilhas (Lead, Ops e Sales), gamificação, certificados, quizzes e tutor de IA.
+Plataforma de cursos de IA aplicada da ARCKHÉ AI: 17 módulos × 3 trilhas (Lead, Ops e Sales), gamificação, certificados, quizzes e tutor de IA.
 
 **URL:** https://linnoff88-dev.github.io/arckhe-academia-lms/
 
@@ -32,4 +32,4 @@ Nenhum segredo é commitado (`.env` no `.gitignore`).
 
 ## Proveniência
 
-Estrutura e módulos derivados do app "IA sem Jargões / Acelerador de Negócios" (Google AI Studio, este usuário) — rebranding Arckhé AI.
+Estrutura e módulos derivados do app "IA sem Jargões / Acelerador de Negócios" (Google AI Studio, este usuário) — rebranding ARCKHÉ AI.
