@@ -2,7 +2,7 @@
 
 Plataforma de cursos de IA aplicada da ARCKHÉ AI: 17 módulos × 3 trilhas (Lead, Ops e Sales), gamificação, certificados, quizzes e tutor de IA.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-academia-lms/
+**URL:** https://linnoff88-dev.github.io/arckhe-academia-lms/guia/
 
 ## Recursos
 
